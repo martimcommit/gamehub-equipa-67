@@ -2,3 +2,5 @@ GAMEHUB — EQUIPA 67
 ===================
 Reviews desta edição:
 (cada membro adiciona AQUI a linha da sua review)
+
+- Jogo Da Velha (reviews/jogo-da-velha.txt) - por Volodymyr Tsilmak
